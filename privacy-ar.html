@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-num="578" data-ico="586">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>سياسة الخصوصية - Kukuluku</title>
+<meta name="description" content="سياسة خصوصية Kukuluku: ما الذي يُرسل للترجمة ومتى، وما الذي يبقى على جهازك، وكيف تحذف كل شيء.">
+<link rel="icon" type="image/png" href="img/icon128.png">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('kk-theme'); } catch (e) { /* закрытый режим */ }
+  if (t !== 'dark' && t !== 'light') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/inter-600.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/jetbrains-mono-400.woff2) format("woff2")}
+:root{--page:#f6f3fe;--panel:#ffffff;--lav:#daccfe;--ink:#2a2496;--deep:#14123a;--sub:#38328f;--body:#2b2759;--alt:#6c5ce7;--btn:#3933bf;--line:rgba(57,51,191,.14);
+  --navy:#15123a;--lime:#dffb64;--limeink:#1f2606;--ui:"Inter","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:light}
+:root[data-theme="dark"]{--page:#08071a;--panel:#12103a;--lav:#15123a;--ink:#f1edff;--deep:#f1edff;--sub:#bdb5f5;--body:#d9d3ff;--alt:#9d90ff;--btn:#daccfe;
+  --line:rgba(218,204,254,.16);--navy:#1b1650;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--body);font-family:var(--ui);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+mark,.hl{padding:1px 5px;margin:0 -1px;border-radius:0;background:var(--lime);color:var(--limeink);font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+kbd{display:inline-block;padding:1px 7px 0;border-radius:6px;background:#fffefb;border:1px solid #c9c0f5;border-bottom-width:2px;font:600 .84em/1.45 var(--mono);color:#2a2496;vertical-align:1px;white-space:nowrap}
+:root[data-theme="dark"] kbd{background:#2a2669;border-color:#4b44a8;color:#fff}
+
+/* шапка */
+.pbar{position:relative;z-index:2;display:flex;align-items:center;gap:28px;max-width:1240px;margin:0 auto;padding:22px 40px}
+.logo{display:flex;align-items:center;gap:8px;margin-right:auto;font-size:21px;font-weight:700;letter-spacing:-.035em;color:var(--deep);text-decoration:none}
+.logo svg{width:23px;height:23px;color:#f25b23}
+.nav{display:flex;gap:26px;font-size:15.5px}
+.nav a{color:var(--sub);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--ink)}
+.nav a.cur{color:var(--ink);box-shadow:inset 0 -2px 0 var(--alt)}
+.tbtn{display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:rgba(57,51,191,.1);color:var(--ink);cursor:pointer}
+.tbtn svg{width:19px;height:19px}.tbtn .su{display:none}
+:root[data-theme="dark"] .tbtn{background:rgba(255,255,255,.08)}
+:root[data-theme="dark"] .tbtn .su{display:block}:root[data-theme="dark"] .tbtn .mo{display:none}
+
+/* верх - сирень, как на главной */
+.phead{position:relative;margin:-84px 12px 0;padding:140px 0 56px;background:var(--lav);border-radius:0 0 40px 40px}
+:root[data-theme="dark"] .phead{background:radial-gradient(ellipse 70% 60% at 50% 110%,rgba(153,138,252,.3),transparent 72%),#15123a}
+h1{margin:0;font-size:clamp(34px,5.6vw,76px);font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--ink);text-wrap:balance}
+.upd{margin:20px 0 0;font-size:16px;color:var(--sub)}
+/* обещание + четыре коротких пункта: тёмная плита с салатовыми значками */
+.stmt{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;margin-top:40px;padding:44px 48px;border-radius:32px;background:var(--navy);color:#cfc8ff;box-shadow:0 30px 60px -36px rgba(20,18,58,.7)}
+:root[data-theme="dark"] .stmt{background:#0d0b28;box-shadow:inset 0 0 0 1px rgba(218,204,254,.14)}
+.stmt .hd{margin:0 0 14px;font-size:36px;font-weight:700;line-height:1.14;letter-spacing:-.035em;color:#fff;text-wrap:balance}
+.stmt .hd mark{padding:0 6px;font-weight:700}
+.stmt .cp{margin:0;font-size:16.5px;line-height:1.6}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px;align-content:center}
+.qc{display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-items:start}
+.qc .ic{grid-row:span 2;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--lime);color:#14123a}
+.qc .ic svg{width:21px;height:21px}
+.qc b{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
+.qc span{font-size:14.5px;line-height:1.45;color:#bdb5f5}
+
+/* содержание - ровная сетка 5 x 2 */
+.toc{margin:40px 0 22px}
+.toc h4{margin:0 0 12px;font:600 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--alt)}
+.toc ol{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0;padding:0}
+.toc a{display:flex;align-items:flex-start;gap:10px;height:100%;padding:12px 14px;border-radius:16px;background:var(--panel);border:1px solid var(--line);color:var(--sub);text-decoration:none;font-size:14px;line-height:1.3;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.toc a b{flex:none;font:600 11.5px/1.55 var(--mono);color:var(--alt)}
+.toc a:hover{border-color:var(--alt);color:var(--ink);transform:translateY(-1px)}
+
+/* плитки разделов */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{--bg:#fff;--hd:#2a2496;--tx:#2b2759;--mu:#6c5ce7;--cd:#f4f0ff;--cdb:rgba(57,51,191,.16);--wm:#3933bf;--wo:.07;--sf:#f4f0ff;
+  position:relative;overflow:hidden;isolation:isolate;scroll-margin-top:20px;padding:44px 48px 120px;border-radius:32px;background:var(--bg);color:var(--tx)}
+.t-white{box-shadow:inset 0 0 0 1px rgba(57,51,191,.08)}
+.t-soft{--bg:#ebe4ff;--cd:#fff;--sf:#fff}
+.t-lav{--bg:#daccfe;--hd:#1d1868;--tx:#262163;--mu:#4c3fc4;--cd:#fff;--cdb:rgba(57,51,191,.2);--wo:.09;--sf:#fff}
+.t-navy{--bg:#15123a;--hd:#fff;--tx:#d4cdff;--mu:#9d90ff;--cd:rgba(255,255,255,.08);--cdb:rgba(218,204,254,.22);--wm:#998afc;--wo:.16;--sf:rgba(255,255,255,.06)}
+.t-lime{--bg:#dffb64;--hd:#14123a;--tx:#262d0b;--mu:#4b5714;--cd:#fff;--cdb:rgba(20,18,58,.2);--wm:#14123a;--wo:.08}
+.t-grad{--bg:linear-gradient(150deg,#c0bdfd 0%,#998afc 100%);--hd:#14123a;--tx:#1d1950;--mu:#2f27a8;--cd:#fff;--cdb:rgba(20,18,58,.18);--wm:#fff;--wo:.22}
+.t-lime .hl,.t-lime mark{background:#14123a;color:var(--lime)}
+.num{position:absolute;z-index:-1;right:22px;bottom:-58px;font-size:220px;font-weight:700;line-height:1;letter-spacing:-.07em;color:var(--wm);opacity:var(--wo);pointer-events:none;user-select:none}
+/* номер раздела - 578 «Маркер»: салатовая полоса с острыми углами, как выделения в тексте */
+.kn{display:inline-flex;align-items:center;justify-content:center;padding:6px 10px;background:var(--lime);color:#14123a;font:700 15px/1 var(--ui);letter-spacing:0;font-variant-numeric:tabular-nums}
+.t-lime .kn{background:#14123a;color:var(--lime)}
+.tile h2{margin:20px 0 20px;font-size:40px;font-weight:700;line-height:1.06;letter-spacing:-.04em;color:var(--hd);text-wrap:balance}
+.pb{font-size:16px;line-height:1.66}
+.pb p{margin:0 0 14px}
+.pb p:last-child{margin-bottom:0}
+.pb strong{font-weight:700;color:var(--hd)}
+.pb code{padding:1px 7px;border-radius:7px;background:var(--cd);border:1px solid var(--cdb);font:500 .84em/1.5 var(--mono);color:var(--hd);white-space:nowrap}
+.pb a{color:var(--hd)}
+
+/* 01 - широкая плитка с таблицей */
+.wide{grid-column:1/-1;padding:52px 56px 56px}
+.w1{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:64px}
+.wl{position:relative}
+.wide h2{font-size:56px;line-height:1;letter-spacing:-.05em}
+.wide .wl .pb{font-size:17px}
+.wide .num{left:-14px;right:auto;bottom:-40px;font-size:300px}
+table.flow{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.flow th{padding:0 14px 12px;border-bottom:2px solid var(--hd);font:600 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu);text-align:left}
+.flow td{padding:14px;border-bottom:1px solid var(--cdb);vertical-align:top}
+.flow .thw{display:inline-flex;align-items:center;gap:10px}
+/* значки столбцов: салатовые квадраты, как у четырёх пунктов вверху */
+.flow .thi{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--lime);color:#14123a}
+.flow .thi svg{display:block;width:19px;height:19px}
+/* подпись столбца со значком в ячейке - только на телефоне, где заголовков таблицы нет */
+.flow .tl{display:none}
+.flow th:first-child,.flow td:first-child{padding-left:0}
+.flow th:last-child,.flow td:last-child{padding-right:0}
+.flow td:first-child{width:31%;font-weight:600;color:var(--hd)}
+.flow td:nth-child(2){width:40%}
+.flow tbody tr{transition:background .15s}
+.flow tbody tr:hover{background:#faf8ff}
+.notes{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:14px;margin-top:36px;font-size:15px;line-height:1.6}
+.notes p{margin:0;padding:22px 24px;border-radius:22px;background:var(--sf)}
+.notes .n3{background:var(--navy);color:#d4cdff}
+.notes .n3 strong{display:block;margin-bottom:8px;font-size:18px;line-height:1.3;letter-spacing:-.015em;color:#fff}
+.notes .n1 .hl{font-weight:700}
+
+/* 06 - сервисы с кнопками */
+.pb ul{list-style:none;margin:18px 0 0;padding:0}
+.pb ul:not(.steps) li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--cdb)}
+.pb ul:not(.steps) li:last-child{border-bottom:1px solid var(--cdb)}
+.pv{min-width:0}
+.pbtn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:8px 13px 8px 15px;border-radius:999px;background:var(--navy);color:#fff !important;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;white-space:nowrap;transition:background .15s,transform .15s}
+.pbtn svg{width:14px;height:14px}
+.pbtn:hover{background:#3933bf}
+.pbtn:active{transform:scale(.97)}
+:root[data-theme="dark"] .pbtn{background:var(--lime);color:#14123a !important}
+
+/* 07 - шаги удаления */
+.steps li{padding:16px 0;border-top:1px solid var(--cdb)}
+.steps li:last-child{padding-bottom:0}
+.steps .lb{margin-bottom:8px}
+.steps .dash{display:none}
+.path{line-height:2.1}
+.chip{display:inline-block;padding:2px 10px;border-radius:8px;background:var(--cd);border:1px solid var(--cdb);color:var(--hd);font-size:14.5px;font-weight:500;line-height:1.6;white-space:nowrap}
+.ar{font-style:normal;color:var(--mu);padding:0 1px}
+.sg{white-space:nowrap}
+
+/* связь */
+.contact{--mu:#9d90ff;--hd:#fff;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;margin-top:16px;padding:52px 56px;border-radius:32px;background:var(--navy);color:#d4cdff;scroll-margin-top:20px;overflow:hidden}
+:root[data-theme="dark"] .contact,:root[data-theme="dark"] .t-navy,:root[data-theme="dark"] .notes .n3{box-shadow:inset 0 0 0 1px rgba(218,204,254,.16)}
+.contact h2{margin:20px 0 18px;font-size:64px;font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--lime)}
+.cc{margin:0;font-size:17px;line-height:1.6}
+.cc a{color:var(--lime);font:600 .95em var(--mono);text-decoration:underline;text-underline-offset:4px}
+.tp-lime{background:var(--lime)}.tp-white{background:#fff}.tp-lav{background:#c0bdfd}
+.c3{display:flex;flex-direction:column;align-items:flex-start}
+.qrt{font:600 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.qrc{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px;padding:16px 16px 12px;border-radius:22px;background:#fff;text-decoration:none;transition:transform .2s}
+.qrc:hover{transform:rotate(-1.5deg) scale(1.02)}
+.qrc img{display:block;width:170px;height:170px;image-rendering:pixelated}
+.qrc span{font:700 15px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#14123a}
+.qrh{margin-top:16px;font:600 15px/1 var(--mono);color:#fff}
+.qro{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:11px 18px;border-radius:999px;background:var(--lime);color:#14123a;text-decoration:none;font-size:14.5px;font-weight:600;line-height:1;transition:transform .15s}
+.qro svg{width:15px;height:15px}
+.qro:hover{transform:translateY(-1px)}
+.qrp{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#bdb5f5}
+
+/* подвал - как на главной */
+.ft{margin-top:64px;padding:56px 0 36px;border-top:1px solid var(--line);color:var(--sub);font-size:15px}
+.ft .top{display:grid;grid-template-columns:5fr 3fr 3fr 3fr;gap:30px}
+.ft .logo{margin:0 0 12px}
+.ft p{margin:0;line-height:1.55}
+.ft h4{margin:4px 0 14px;font:600 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--alt)}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ft li a,.ft li span{color:var(--ink);text-decoration:none}
+.ft li a:hover{text-decoration:underline;text-underline-offset:3px}
+.ft .bot{display:flex;align-items:center;gap:16px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+.ft .cpy{margin-left:auto;font-size:14px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--alt);outline-offset:2px}
+
+/* тёмная тема плиток */
+:root[data-theme="dark"] .t-white{--bg:#12103a;--hd:#f1edff;--tx:#d9d3ff;--mu:#9d90ff;--cd:rgba(255,255,255,.06);--cdb:rgba(218,204,254,.18);--wm:#998afc;--wo:.12;--sf:#1b1750;box-shadow:inset 0 0 0 1px rgba(218,204,254,.12)}
+:root[data-theme="dark"] .t-soft{--bg:#1a1648;--hd:#f1edff;--tx:#d9d3ff;--mu:#9d90ff;--cd:rgba(255,255,255,.07);--cdb:rgba(218,204,254,.2);--wm:#998afc;--wo:.12}
+:root[data-theme="dark"] .t-lav{--bg:#2a2470;--hd:#fff;--tx:#e3ddff;--mu:#c0bdfd;--cd:rgba(255,255,255,.1);--cdb:rgba(218,204,254,.26);--wm:#daccfe;--wo:.1}
+:root[data-theme="dark"] .t-navy{--bg:#1b1650}
+:root[data-theme="dark"] .t-grad{--bg:linear-gradient(150deg,#3d33a3 0%,#221c66 100%);--hd:#fff;--tx:#e3ddff;--mu:#daccfe;--cd:rgba(255,255,255,.1);--cdb:rgba(218,204,254,.26);--wm:#fff;--wo:.1}
+:root[data-theme="dark"] .flow tbody tr:hover{background:rgba(255,255,255,.03)}
+
+/* планшет */
+@media (max-width:1080px){
+  .stmt{grid-template-columns:1fr;gap:32px}
+  .w1{grid-template-columns:1fr;gap:28px}
+  .wide .num{display:none}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .bento{grid-template-columns:1fr}
+  .toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* телефон */
+@media (max-width:700px){
+  .wrap,.pbar{padding-left:20px;padding-right:20px}
+  .pbar{gap:16px;padding-top:16px;padding-bottom:16px}.nav{gap:16px;font-size:14.5px}.nav .n-how{display:none}
+  .phead{margin:-72px 8px 0;padding:104px 0 28px;border-radius:0 0 28px 28px}
+  .phead .wrap{padding-left:14px;padding-right:14px}
+  h1{font-size:clamp(26px,8.2vw,34px);letter-spacing:-.035em;hyphens:auto}
+  .stmt{margin-top:26px;padding:26px 22px;border-radius:24px;gap:26px}
+  .stmt .hd{font-size:25px}
+  .quick{grid-template-columns:1fr;gap:18px}
+  .toc{margin:26px 0 16px}
+  .toc ol{display:flex;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;width:calc(100% + 40px);scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+  .toc ol::-webkit-scrollbar{display:none}
+  .toc a{align-items:center;padding:9px 14px;border-radius:999px;white-space:nowrap}
+  .bento{gap:10px}
+  .tile{padding:28px 22px 92px;border-radius:24px}
+  .wide{padding:28px 22px 34px;border-radius:24px}
+  .tile h2{font-size:29px;margin:16px 0 14px}
+  .wide h2{font-size:34px}
+  .num{font-size:150px;bottom:-38px;right:12px}
+  .pb{font-size:15.5px}
+  table.flow,.flow tbody,.flow tr,.flow td{display:block;width:auto !important}
+  .flow thead{display:none}
+  .flow tr{padding:14px 0;border-bottom:1px solid var(--cdb)}
+  .flow tr:first-child{border-top:2px solid var(--hd)}
+  .flow td{padding:3px 0 !important;border:0}
+  .flow td:first-child{font-size:16px;margin-bottom:4px}
+  .flow .tl{display:flex;align-items:center;gap:8px;margin:6px 0 4px;font:600 10.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+  .flow .tl .thi{width:24px;height:24px;border-radius:7px}
+  .flow .tl .thi svg{width:15px;height:15px}
+  .flow tbody tr:hover{background:none}
+  .notes{margin-top:22px;gap:10px}
+  .notes p{padding:18px 18px;border-radius:18px}
+  .pb ul:not(.steps) li{flex-direction:column;align-items:flex-start;gap:10px}
+  .contact{grid-template-columns:1fr;gap:34px;padding:30px 22px 34px;border-radius:24px}
+  .contact h2{font-size:46px}
+  .ft .top{grid-template-columns:1fr 1fr;gap:26px}.ft .top>div:first-child{grid-column:span 2}.ft .bot{flex-wrap:wrap}.ft .cpy{margin-left:0}
+}
+@media (max-width:400px){.pbar{gap:12px}.nav{gap:12px;font-size:14px}.logo{font-size:19px}.tbtn{width:36px;height:36px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+/* переключатель языка в подвале (25.11) - как на главной */
+details.lang{position:relative}
+details.lang>summary{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:14.5px;cursor:pointer;list-style:none}
+details.lang>summary::-webkit-details-marker{display:none}
+details.lang>summary svg{width:16px;height:16px}
+details.lang>summary .lg{width:17px;height:17px}
+details.lang[open]>summary svg:last-child{transform:rotate(180deg)}
+details.lang .lmenu{position:absolute;left:0;bottom:calc(100% + 8px);z-index:30;min-width:180px;padding:6px;border-radius:16px;background:var(--panel);border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(20,18,58,.45)}
+details.lang .lmenu a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14.5px}
+details.lang .lmenu a:hover{background:var(--page)}
+details.lang .lmenu a[aria-current]{font-weight:600}
+
+html[dir=rtl] .logo{margin-right:0;margin-left:auto}
+html[dir=rtl] .num{right:auto;left:22px}
+html[dir=rtl] .wide .num{left:auto;right:-14px}
+html[dir=rtl] .flow th{text-align:right}
+html[dir=rtl] .flow th:first-child,html[dir=rtl] .flow td:first-child{padding-left:14px;padding-right:0}
+html[dir=rtl] .flow th:last-child,html[dir=rtl] .flow td:last-child{padding-right:14px;padding-left:0}
+html[dir=rtl] .ft .cpy{margin-left:0;margin-right:auto}
+html[dir=rtl] details.lang .lmenu{left:auto;right:0}
+html[dir=rtl] .pbtn svg{transform:scaleX(-1)}
+html[dir=rtl],html[dir=rtl] *{letter-spacing:0!important}
+html[dir=rtl] body :not(kbd):not(code){font-family:Inter,"Segoe UI","Noto Sans Arabic",Tahoma,sans-serif!important}
+@media (max-width:700px){html[dir=rtl] .num{right:auto;left:12px}html[dir=rtl] .wide .num{left:auto;right:-14px}html[dir=rtl] .ft .cpy{margin-right:0}}
+</style>
+<link rel="canonical" href="https://praviloalex.github.io/kukuluku/privacy-ar.html">
+<link rel="alternate" hreflang="en" href="https://praviloalex.github.io/kukuluku/privacy-en.html">
+<link rel="alternate" hreflang="es" href="https://praviloalex.github.io/kukuluku/privacy-es.html">
+<link rel="alternate" hreflang="ru" href="https://praviloalex.github.io/kukuluku/privacy.html">
+<link rel="alternate" hreflang="uk" href="https://praviloalex.github.io/kukuluku/privacy-uk.html">
+<link rel="alternate" hreflang="ar" href="https://praviloalex.github.io/kukuluku/privacy-ar.html">
+<link rel="alternate" hreflang="fa" href="https://praviloalex.github.io/kukuluku/privacy-fa.html">
+<link rel="alternate" hreflang="zh" href="https://praviloalex.github.io/kukuluku/privacy-zh.html">
+<link rel="alternate" hreflang="ja" href="https://praviloalex.github.io/kukuluku/privacy-ja.html">
+<link rel="alternate" hreflang="pt" href="https://praviloalex.github.io/kukuluku/privacy-pt.html">
+<link rel="alternate" hreflang="tr" href="https://praviloalex.github.io/kukuluku/privacy-tr.html">
+<link rel="alternate" hreflang="vi" href="https://praviloalex.github.io/kukuluku/privacy-vi.html">
+<link rel="alternate" hreflang="id" href="https://praviloalex.github.io/kukuluku/privacy-id.html">
+<link rel="alternate" hreflang="hi" href="https://praviloalex.github.io/kukuluku/privacy-hi.html">
+<link rel="alternate" hreflang="ro" href="https://praviloalex.github.io/kukuluku/privacy-ro.html">
+<link rel="alternate" hreflang="x-default" href="https://praviloalex.github.io/kukuluku/privacy-en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kukuluku">
+<meta property="og:title" content="سياسة الخصوصية - Kukuluku">
+<meta property="og:description" content="سياسة خصوصية Kukuluku: ما الذي يُرسل للترجمة ومتى، وما الذي يبقى على جهازك، وكيف تحذف كل شيء.">
+<meta property="og:url" content="https://praviloalex.github.io/kukuluku/privacy-ar.html">
+<meta property="og:image" content="https://praviloalex.github.io/kukuluku/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="pbar">
+  <a class="logo" href="home-ar.html"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43.2" fill="none" stroke="currentColor" stroke-width="13.6"/><circle cx="50" cy="50" r="17.3" fill="currentColor"/></svg>Kukuluku</a>
+  <nav class="nav" aria-label="الأقسام"><a class="n-how" href="home-ar.html#how">كيف يعمل</a><a href="home-ar.html#faq">أسئلة</a><a class="cur" href="#top" aria-current="page">الخصوصية</a></nav>
+  <button class="tbtn" type="button" aria-label="مظهر فاتح أو داكن"><svg class="mo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="su" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</header>
+<section class="phead" id="top">
+  <div class="wrap">
+    <h1>سياسة الخصوصية</h1>
+    <p class="upd">آخر تحديث: 30 أكتوبر 2026</p>
+    <div class="stmt">
+      <div class="sl"><p class="hd">Kukuluku <mark>لا يجمع ولا يبيع ولا يشارك</mark> بياناتك الشخصية.</p><p class="cp">صُممت الإضافة لترجمة النص المحدَّد - والصفحة الظاهرة ما دمت تضغط على مفتاح - بلا حسابات ولا إعلانات ولا تحليلات ولا تتبّع من أطراف ثالثة.</p></div>
+      <div class="quick"><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M11 5c-1 4.5-3.8 7.4-7 8.6M6.2 8.4c1.3 2.4 3.4 4.3 6 5.2"/><path d="M13 21l4-9 4 9M14.4 18h5.2"/></svg></span><b>الترجمة الأساسية</b><span>ترجمة Google للنص المحدَّد، وللصفحة الظاهرة ما دمت تضغط على المفتاح.</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><b>ذكاء اصطناعي اختياري</b><span>مفتاحك الخاص: مفتاح API الخاص بك، وخدمتك.</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><b>حفظ على الجهاز</b><span>المفاتيح والسجل والمفردات تبقى على الجهاز.</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 10 7a14 14 0 0 1-2.7 3.6M6.6 6.6A14 14 0 0 0 2 12c1 2 5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span><b>بلا عناوين</b><span>الصفحات التي تزورها لا تُسجَّل أبدًا.</span></div></div>
+    </div>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="toc" aria-label="المحتويات"><h4>المحتويات</h4><ol><li><a href="#s01"><b>01</b>ما الذي يُرسل ومتى</a></li><li><a href="#s02"><b>02</b>عنوان الصفحة التي أنت فيها</a></li><li><a href="#s03"><b>03</b>السجل والمفردات</a></li><li><a href="#s04"><b>04</b>المواقع التي تضيفها أنت</a></li><li><a href="#s05"><b>05</b>بلا تحليلات، بلا إعلانات، بلا بيع</a></li><li><a href="#s06"><b>06</b>خدمات الأطراف الثالثة</a></li><li><a href="#s07"><b>07</b>كيف تحذف بياناتك</a></li><li><a href="#s08"><b>08</b>مفاتيح API</a></li><li><a href="#s09"><b>09</b>تغييرات السياسة</a></li><li><a href="#contact"><b>10</b>تواصل معنا</a></li></ol></nav>
+  <div class="bento">
+<section class="tile t-white wide" id="s01">
+  <div class="w1"><div class="wl"><span class="kn">01</span><h2>ما الذي يُرسل ومتى</h2><div class="pb"><p>ليس لدى Kukuluku خوادم خاصة، ولا يحتاج إلى حساب. يذهب النص مباشرة من متصفحك إلى ترجمة Google، وإلى خدمة الذكاء الاصطناعي التي اخترتها إذا فعّلتها.</p></div><span class="num" aria-hidden="true">01</span></div>
+  <div class="wr pb"><table class="flow"><thead><tr><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5" /> <path d="M11 11.5v-2a1.5 1.5 0 0 1 3 0v2.5" /> <path d="M14 10.5a1.5 1.5 0 0 1 3 0v1.5" /> <path d="M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" /> <path d="M5 3l-1 -1" /> <path d="M4 7h-1" /> <path d="M14 3l1 -1" /> <path d="M15 6h1" /> </svg></span>ما تفعله</span></th><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span></th><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span></th></tr></thead><tbody><tr><td data-l="ما تفعله">تحدّد نصًا</td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>النص المحدَّد.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>السجل الأخير وذاكرة الكلمات، على جهازك</td></tr><tr><td data-l="ما تفعله">تحدّد نصك في حقل وتضغط <kbd>Alt+Q</kbd></td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>هذا النص. حقول كلمات المرور والبطاقات والرموز لمرة واحدة لا تُقرأ أبدًا.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>لا شيء</td></tr><tr><td data-l="ما تفعله">تضغط مطولًا على <kbd>Alt+Q</kbd></td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>النص الظاهر على الشاشة وقليل مما حوله.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>لا شيء: تترك المفتاح فتعود الصفحة كما كانت</td></tr><tr><td data-l="ما تفعله">تضغط <kbd>Alt+Q</kbd> مرتين</td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>النص الظاهر على الشاشة والنص الذي يضيفه الموقع لاحقًا.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>لا شيء: تتوقف الترجمة بـAlt+Q أو Esc أو الشريط</td></tr><tr><td data-l="ما تفعله">تترجم موقعًا دائمًا</td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>النص الظاهر، في كل مرة تُفتح فيها صفحة من هذا الموقع. يُلغى من نافذة Kukuluku.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>اسم الموقع، في قائمتك الخاصة</td></tr><tr><td data-l="ما تفعله">تضغط مطولًا على <kbd>Alt</kbd> فوق فقرة</td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>هذه الفقرة، والفقرة التالية إن كانت قريبة.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>لا شيء</td></tr><tr><td data-l="ما تفعله">تنقر مع الضغط على <kbd>Alt</kbd></td><td data-l="ما يُرسل"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>ما يُرسل</span>الكلمة التي تختارها، لمدخلها في القاموس؛ والجملة مرة أخرى إن طلبت صياغة أخرى للترجمة.</td><td data-l="ما يُحفظ"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>ما يُحفظ</span>ما تحفظه أنت فقط</td></tr></tbody></table></div></div>
+  <div class="notes pb"><p class="n1"><span class="hl">ما دمت تضغط على المفتاح، لا يُقرأ أبدًا ولا يُرسل</span> - النص في حقول الإدخال والمحرّرات، وكلمات المرور، وكتل الشيفرة، والأجزاء التي يضع لها الموقع علامة «لا تُترجم»، وعنوان الصفحة ورابطها. حين يكون Kukuluku متوقفًا مؤقتًا أو معطّلًا لموقع ما، فإن الضغط على المفاتيح لا يترجم الصفحة فيه.</p><p class="n2">في بقية الأوقات يقرأ Kukuluku النص المحدَّد والجملة المحيطة به فقط. ومع كل طلب تُرسل لغة الترجمة أيضًا. يستخدم النطق أصوات تحويل النص إلى كلام في متصفحك؛ وبعضها يعمل عبر الإنترنت. تبقى الترجمات في ذاكرة علامة التبويب المفتوحة حتى يُعاد تحميلها أو تُغلق، ولا تصل إلى السجل أو المفردات إلا إذا حفظت أنت كلمة أو جملة.</p><p class="n3"><strong>لا شيء آخر يغادر جهازك، وعناوين الصفحات لا تُسجَّل إطلاقًا.</strong> السجل والكلمات المحفوظة وذاكرة الكلمات وعدّادات الاستخدام تبقى على الجهاز: انظر القسم 03. تعالج الخدمات النص وفق سياساتها، ولا يتحكم Kukuluku فيما تحتفظ به: انظر القسم 06.</p></div>
+</section>
+<section class="tile t-navy" id="s02"><span class="num" aria-hidden="true">02</span><span class="kn">02</span><h2>عنوان الصفحة التي أنت فيها</h2><div class="pb"><p><span class="hl">لا يسجّل Kukuluku عناوين الصفحات التي تزورها.</span> لا يوجد سجل تصفّح ولا قائمة عناوين - لا في سجلك، ولا في مفرداتك، ولا في ذاكرة الكلمات، ولا على أي خادم. أسماء المواقع الوحيدة المحفوظة هي التي تضيفها أنت، وهي موصوفة في القسم 04.</p> <p>تستخدم الإضافة عنوان علامة التبويب التي أنت فيها في حالتين. <span class="hl">في كل صفحة</span> تتحقق، على جهازك، إن كانت الصفحة من مستندات Google أو جداول بيانات Google، وإن كان اسم الموقع في قوائمك من القسم 04، لتعرف متى تصمت ومتى تترجم. و<span class="hl">ما دامت نافذة Kukuluku مفتوحة</span>، تأخذ اسم الموقع - مثل <code>example.com</code> - لتعرضه بجانب مفتاحَي التبديل <span class="hl">«الترجمة على هذا الموقع»</span> و<span class="hl">«ترجمة الصفحات دائمًا»</span>. ولهذا الغرض يوجد إذن <code>activeTab</code>.</p> <p>في الحالتين يُستخدم العنوان على جهازك ثم يُترك مباشرة. لا يُدوَّن اسم موقع إلا إذا غيّرت أنت أحد هذين المفتاحين، وعندها يذهب إلى قائمتك الخاصة على الجهاز، الموصوفة في القسم 04.</p> <p>كانت الإصدارات السابقة تحفظ عنوان الصفحة مع كل كلمة محفوظة. لم يعد الإصدار 3.0 يفعل ذلك، وهو يحذف تلك العناوين القديمة من جهازك عند التحديث.</p></div></section>
+<section class="tile t-lav" id="s03"><span class="num" aria-hidden="true">03</span><span class="kn">03</span><h2>السجل والمفردات</h2><div class="pb"><p>يمكن لـKukuluku حفظ الترجمات الأخيرة في متصفحك لتتمكن من مراجعتها أو نسخها من نافذة الإضافة. قد يتضمن هذا السجل النص المحدَّد، والترجمة، ولغة المصدر، ولغة الترجمة، والوقت، و<span class="hl">الجملة المحيطة بالنص المحدَّد</span> - تُستخدم لعرض العبارة في سياقها حين تراجع كلمة محفوظة.</p> <p>الكلمات التي تبحث عنها أكثر من مرة، والكلمات أو الجمل التي تحفظها أنت، تبقى على الجهاز كمفردات للمراجعة. يتضمن كل مدخل الكلمة أو العبارة، وترجمتها، وجملة مثال، وفي كم يومًا مختلفًا صادفتها، وتقدّمك في المراجعة. ولا يتضمن الصفحة التي جاءت منها.</p> <p>ويحتفظ Kukuluku أيضًا على الجهاز بـ<span class="hl">ذاكرة الكلمات</span>: لكل كلمة تترجمها تسجّل الترجمة، وعدد مرات البحث عنها، ومتى رأيتها أول مرة وآخر مرة. وبفضلها تُترجم الكلمة المكررة على الفور ودون الاتصال بالشبكة. لا تحفظ عناوين صفحات ولا جملًا، وحجمها محدود حتى لا تكبر بلا نهاية.</p> <p>كل هذا محفوظ عبر <code>chrome.storage.local</code> على جهازك أنت. <strong>لا يُرسل شيء منه إلى خوادم Kukuluku</strong> - فلا خوادم لـKukuluku - ويمكن مسحه كله من الإضافة.</p> <p>العدّادات على الجهاز، مثل عدد الترجمات والأيام النشطة، تحدّد متى يُعرض طلب اختياري للتقييم أو الدعم. لا تحتوي على معرّفات شخصية وتبقى على جهازك.</p></div></section>
+<section class="tile t-soft" id="s04"><span class="num" aria-hidden="true">04</span><span class="kn">04</span><h2>المواقع التي تضيفها أنت</h2><div class="pb"><p>يمكنك إيقاف Kukuluku لموقع معيّن. عندها يُحفظ اسم الموقع على الجهاز لتعرف الإضافة أن عليها الصمت هناك.</p> <p>ويمكنك أيضًا ضبط موقع على <span class="hl">«ترجمة الصفحات دائمًا»</span>. عندها يُحفظ اسمه في قائمة ثانية على الجهاز، لتفتح الإضافة صفحات هذا الموقع مترجمة.</p> <p>تحتوي هذه القوائم على <span class="hl">المواقع التي أضفتها أنت فقط</span>. وهي ليست سجلًا لما زرته: الموقع الذي لم تغيّر له شيئًا لا يظهر فيها. يمكنك إعادة أي من المفتاحين من نافذة Kukuluku وأنت على ذلك الموقع؛ والقائمة الكاملة «مواقع بلا ترجمة» موجودة أيضًا في إعدادات الإضافة. وإعداداتك الأخرى - الإيماءات التي عطّلتها، واللغة التي تكتب بها - تُحفظ على الجهاز بالطريقة نفسها.</p></div></section>
+<section class="tile t-lime" id="s05"><span class="num" aria-hidden="true">05</span><span class="kn">05</span><h2>بلا تحليلات، بلا إعلانات، بلا بيع</h2><div class="pb"><p>لا يتضمن Kukuluku أدوات تتبّع للتحليلات ولا حزم إعلانات، ولا يبيع بيانات المستخدمين.</p> <p>حين تحذف Kukuluku، يفتح Chrome صفحة قصيرة على موقعنا تسألك عن السبب. لا يحمل عنوانها إلا إصدار الإضافة ولغة القائمة - لا عناوين صفحات ولا سجل ولا معرّفات. إذا اخترت أسبابًا وضغطت «إرسال»، تُسجَّل هذه الأسباب والإصدار واللغة فقط، في نموذج Google؛ وإذا لم تكن لغتك موجودة واخترتها من القائمة، تُسجَّل اللغة التي تطلبها أيضًا. ويمكنك كذلك وصف المشكلة بكلماتك، حتى 1000 حرف، وترك عنوان بريد إلكتروني إن أردت ردًا: يُسجَّل كلاهما كما كتبته، ولا يُستخدم البريد إلا للرد عليك. لا يُرسل شيء قبل الضغط على «إرسال»، والإجابة اختيارية، وإغلاق الصفحة لا يرسل شيئًا.</p> <p>يستخدم Kukuluku بيانات المستخدمين فقط لتقديم ترجمة النص المحدَّد والصفحة الظاهرة، والشروح الاختيارية بالذكاء الاصطناعي، ولتحسينها، ويلتزم بسياسة بيانات المستخدمين في سوق Chrome الإلكتروني، بما في ذلك متطلبات الاستخدام المحدود (Limited Use).</p></div></section>
+<section class="tile t-white" id="s06"><span class="num" aria-hidden="true">06</span><span class="kn">06</span><h2>خدمات الأطراف الثالثة</h2><div class="pb"><p>قد يُرسل النص المحدَّد - والنص الظاهر في الصفحة ما دمت تضغط على مفاتيح ترجمة الصفحة - إلى الخدمات التالية، بحسب إعداداتك:</p> <ul> <li><div class="pv"><span class="hl">ترجمة Google</span> - الترجمة الأساسية، ومداخل القاموس، وصياغات أخرى لترجمة الجملة.</div> <a class="pbtn" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">خصوصية Google<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">Anthropic Claude</span> - شروح اختيارية بالذكاء الاصطناعي.</div> <a class="pbtn" href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">خصوصية Anthropic<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">OpenAI GPT</span> - شروح اختيارية بالذكاء الاصطناعي.</div> <a class="pbtn" href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">خصوصية OpenAI<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">Google Gemini</span> - شروح اختيارية بالذكاء الاصطناعي.</div> <a class="pbtn" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">خصوصية Google<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">xAI Grok</span> - شروح اختيارية بالذكاء الاصطناعي.</div> <a class="pbtn" href="https://x.ai/legal/privacy-policy" target="_blank" rel="noopener noreferrer">خصوصية xAI<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> </ul></div></section>
+<section class="tile t-navy" id="s07"><span class="num" aria-hidden="true">07</span><span class="kn">07</span><h2>كيف تحذف بياناتك</h2><div class="pb"><ul class="steps"> <li><div class="lb"><span class="hl">كل شيء دفعة واحدة</span><span class="dash"> - </span></div><div class="path">احذف Kukuluku من صفحة <code>chrome://extensions</code>. هذا يمسح كل التخزين المحلي للإضافة.</div></li> <li><div class="lb"><span class="hl">مفتاح API</span><span class="dash"> - </span></div><div class="path">افتح <span class="chip">Kukuluku</span> <span class="sg"><i class="ar">&larr; </i><span class="chip">الإعدادات</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">شروح الذكاء الاصطناعي</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">امسح حقل المفتاح</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">احفظ المفتاح</span>.</span></div></li> <li><div class="lb"><span class="hl">سجل الترجمات</span><span class="dash"> - </span></div><div class="path">افتح <span class="chip">Kukuluku</span> <span class="sg"><i class="ar">&larr; </i><span class="chip">الإعدادات</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">البيانات</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">مسح السجل</span>.</span></div></li> <li><div class="lb"><span class="hl">المفردات</span><span class="dash"> - </span></div><div class="path">افتح <span class="chip">Kukuluku</span> <span class="sg"><i class="ar">&larr; </i><span class="chip">مفرداتي</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">حذف بجانب الكلمة</span>.</span></div></li> <li><div class="lb"><span class="hl">مواقع بلا ترجمة</span><span class="dash"> - </span></div><div class="path">افتح <span class="chip">Kukuluku</span> <span class="sg"><i class="ar">&larr; </i><span class="chip">الإعدادات</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">مواقع بلا ترجمة</span></span> <span class="sg"><i class="ar">&larr; </i><span class="chip">أعد تفعيل الموقع</span>.</span></div></li> </ul></div></section>
+<section class="tile t-grad" id="s08"><span class="num" aria-hidden="true">08</span><span class="kn">08</span><h2>مفاتيح API</h2><div class="pb"><p>تُحفظ مفاتيح API <span class="hl">على جهازك فقط</span> عبر <code>chrome.storage.local</code>.</p> <p>لا تُرسل المفاتيح إلى البنية التحتية لـKukuluku. يُرسل المفتاح فقط إلى خدمة الذكاء الاصطناعي التي أدخلته لها، وفقط حين تطلب شرحًا.</p></div></section>
+<section class="tile t-white" id="s09"><span class="num" aria-hidden="true">09</span><span class="kn">09</span><h2>تغييرات السياسة</h2><div class="pb"><p>إذا تغيّرت هذه السياسة تغييرًا جوهريًا، فسنحدّث التاريخ أعلاه ونصف أهم التغييرات في ملاحظات الإصدار في سوق Chrome الإلكتروني.</p></div></section>
+  </div>
+  <section class="contact" id="contact">
+    <div class="c1"><span class="kn">10</span><h2>تواصل معنا</h2><p class="cc">أسئلة؟ افتح Kukuluku &larr; الإعدادات &larr; كيف يعمل &larr; راسلنا، أو اكتب إلى <a href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer">@kukuluku_bot</a>.</p></div>
+    <div class="c3">
+      <div class="qrt">بوت Telegram</div>
+      <a class="qrc" href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer" aria-label="افتح بوت Kukuluku في Telegram"><img src="img/qr-bot.png" width="220" height="220" alt="رمز QR إلى @kukuluku_bot"><span>امسح الرمز</span></a>
+      <div class="qrh">@kukuluku_bot</div>
+      <a class="qro" href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer">افتح في Telegram<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <p class="qrp">أخبار سريعة ودعم وميزات جديدة قبل الجميع. بلا رسائل مزعجة.</p>
+    </div>
+  </section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="top">
+    <div><a class="logo" href="home-ar.html"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43.2" fill="none" stroke="currentColor" stroke-width="13.6"/><circle cx="50" cy="50" r="17.3" fill="currentColor"/></svg>Kukuluku</a><p>يترجم النص المحدّد إلى لغتك<br>يترجم الصفحة كاملة</p></div>
+    <div><h4>الأقسام</h4><ul><li><a href="home-ar.html#how">كيف يعمل</a></li><li><a href="home-ar.html#faq">أسئلة</a></li><li><a href="home-ar.html#privacy">الخصوصية</a></li></ul></div>
+    <div><h4>المستندات</h4><ul><li><a href="#top">سياسة الخصوصية</a></li><li><span>ما الجديد</span></li></ul></div>
+    <div><h4>تواصل معنا</h4><ul><li><a href="https://t.me/kukuluku_bot" target="_blank" rel="noopener">راسلنا</a></li><li><a href="https://chromewebstore.google.com/detail/kukuluku/hjjilfhmifjaaifbddfcfpcipeogclen" target="_blank" rel="noopener">سوق Chrome الإلكتروني</a></li></ul></div>
+  </div>
+  <div class="bot"><details class="lang"><summary><svg class="lg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /> </svg><span>العربية</span><svg class="lc" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="m6 9 6 6 6-6" /> </svg></summary><div class="lmenu"><a href="privacy-en.html" hreflang="en" lang="en">English</a><a href="privacy-es.html" hreflang="es" lang="es">Español</a><a href="privacy.html" hreflang="ru" lang="ru">Русский</a><a href="privacy-uk.html" hreflang="uk" lang="uk">Українська</a><a href="privacy-ar.html" hreflang="ar" lang="ar" aria-current="true">العربية</a><a href="privacy-fa.html" hreflang="fa" lang="fa">فارسی</a><a href="privacy-zh.html" hreflang="zh" lang="zh">中文</a><a href="privacy-ja.html" hreflang="ja" lang="ja">日本語</a><a href="privacy-pt.html" hreflang="pt" lang="pt">Português (Brasil)</a><a href="privacy-tr.html" hreflang="tr" lang="tr">Türkçe</a><a href="privacy-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a><a href="privacy-id.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="privacy-hi.html" hreflang="hi" lang="hi">हिन्दी</a><a href="privacy-ro.html" hreflang="ro" lang="ro">Română</a></div></details><span class="cpy">© 2026 Kukuluku&nbsp;- يساعدك على قراءة ما لا تفهمه</span></div>
+</div></footer>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  document.querySelector('.tbtn').addEventListener('click', function () {
+    var t = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('kk-theme', t); } catch (e) { /* без памяти - не страшно */ }
+  });
+})();
+</script>
+<script>
+/* Выбор в переключателе языка запоминается: корень больше не переводит на язык браузера. */
+document.querySelectorAll('body a[hreflang]').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('kk-lang', a.getAttribute('hreflang')); } catch (e) { /* закрытый режим */ } });
+});
+</script>
+</body>
+</html>

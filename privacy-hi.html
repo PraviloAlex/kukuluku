@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="hi" data-num="578" data-ico="586">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>गोपनीयता नीति - Kukuluku</title>
+<meta name="description" content="Kukuluku की गोपनीयता नीति: अनुवाद के लिए क्या और कब भेजा जाता है, आपके कंप्यूटर पर क्या रहता है और सब कुछ कैसे मिटाएँ।">
+<link rel="icon" type="image/png" href="img/icon128.png">
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('kk-theme'); } catch (e) { /* закрытый режим */ }
+  if (t !== 'dark' && t !== 'light') t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+})();
+</script>
+<style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-500.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600 800;font-display:swap;src:url(fonts/inter-600.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/jetbrains-mono-400.woff2) format("woff2")}
+:root{--page:#f6f3fe;--panel:#ffffff;--lav:#daccfe;--ink:#2a2496;--deep:#14123a;--sub:#38328f;--body:#2b2759;--alt:#6c5ce7;--btn:#3933bf;--line:rgba(57,51,191,.14);
+  --navy:#15123a;--lime:#dffb64;--limeink:#1f2606;--ui:"Inter","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace;color-scheme:light}
+:root[data-theme="dark"]{--page:#08071a;--panel:#12103a;--lav:#15123a;--ink:#f1edff;--deep:#f1edff;--sub:#bdb5f5;--body:#d9d3ff;--alt:#9d90ff;--btn:#daccfe;
+  --line:rgba(218,204,254,.16);--navy:#1b1650;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--page);color:var(--body);font-family:var(--ui);-webkit-font-smoothing:antialiased;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+mark,.hl{padding:1px 5px;margin:0 -1px;border-radius:0;background:var(--lime);color:var(--limeink);font-weight:600;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+kbd{display:inline-block;padding:1px 7px 0;border-radius:6px;background:#fffefb;border:1px solid #c9c0f5;border-bottom-width:2px;font:600 .84em/1.45 var(--mono);color:#2a2496;vertical-align:1px;white-space:nowrap}
+:root[data-theme="dark"] kbd{background:#2a2669;border-color:#4b44a8;color:#fff}
+
+/* шапка */
+.pbar{position:relative;z-index:2;display:flex;align-items:center;gap:28px;max-width:1240px;margin:0 auto;padding:22px 40px}
+.logo{display:flex;align-items:center;gap:8px;margin-right:auto;font-size:21px;font-weight:700;letter-spacing:-.035em;color:var(--deep);text-decoration:none}
+.logo svg{width:23px;height:23px;color:#f25b23}
+.nav{display:flex;gap:26px;font-size:15.5px}
+.nav a{color:var(--sub);text-decoration:none;padding:6px 0}
+.nav a:hover{color:var(--ink)}
+.nav a.cur{color:var(--ink);box-shadow:inset 0 -2px 0 var(--alt)}
+.tbtn{display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:rgba(57,51,191,.1);color:var(--ink);cursor:pointer}
+.tbtn svg{width:19px;height:19px}.tbtn .su{display:none}
+:root[data-theme="dark"] .tbtn{background:rgba(255,255,255,.08)}
+:root[data-theme="dark"] .tbtn .su{display:block}:root[data-theme="dark"] .tbtn .mo{display:none}
+
+/* верх - сирень, как на главной */
+.phead{position:relative;margin:-84px 12px 0;padding:140px 0 56px;background:var(--lav);border-radius:0 0 40px 40px}
+:root[data-theme="dark"] .phead{background:radial-gradient(ellipse 70% 60% at 50% 110%,rgba(153,138,252,.3),transparent 72%),#15123a}
+h1{margin:0;font-size:clamp(34px,5.6vw,76px);font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--ink);text-wrap:balance}
+.upd{margin:20px 0 0;font-size:16px;color:var(--sub)}
+/* обещание + четыре коротких пункта: тёмная плита с салатовыми значками */
+.stmt{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;margin-top:40px;padding:44px 48px;border-radius:32px;background:var(--navy);color:#cfc8ff;box-shadow:0 30px 60px -36px rgba(20,18,58,.7)}
+:root[data-theme="dark"] .stmt{background:#0d0b28;box-shadow:inset 0 0 0 1px rgba(218,204,254,.14)}
+.stmt .hd{margin:0 0 14px;font-size:36px;font-weight:700;line-height:1.14;letter-spacing:-.035em;color:#fff;text-wrap:balance}
+.stmt .hd mark{padding:0 6px;font-weight:700}
+.stmt .cp{margin:0;font-size:16.5px;line-height:1.6}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:26px 28px;align-content:center}
+.qc{display:grid;grid-template-columns:42px 1fr;column-gap:14px;align-items:start}
+.qc .ic{grid-row:span 2;display:grid;place-items:center;width:42px;height:42px;border-radius:13px;background:var(--lime);color:#14123a}
+.qc .ic svg{width:21px;height:21px}
+.qc b{font-size:16px;font-weight:600;color:#fff;line-height:1.3}
+.qc span{font-size:14.5px;line-height:1.45;color:#bdb5f5}
+
+/* содержание - ровная сетка 5 x 2 */
+.toc{margin:40px 0 22px}
+.toc h4{margin:0 0 12px;font:600 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--alt)}
+.toc ol{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:0;padding:0}
+.toc a{display:flex;align-items:flex-start;gap:10px;height:100%;padding:12px 14px;border-radius:16px;background:var(--panel);border:1px solid var(--line);color:var(--sub);text-decoration:none;font-size:14px;line-height:1.3;transition:background .15s,border-color .15s,color .15s,transform .15s}
+.toc a b{flex:none;font:600 11.5px/1.55 var(--mono);color:var(--alt)}
+.toc a:hover{border-color:var(--alt);color:var(--ink);transform:translateY(-1px)}
+
+/* плитки разделов */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tile{--bg:#fff;--hd:#2a2496;--tx:#2b2759;--mu:#6c5ce7;--cd:#f4f0ff;--cdb:rgba(57,51,191,.16);--wm:#3933bf;--wo:.07;--sf:#f4f0ff;
+  position:relative;overflow:hidden;isolation:isolate;scroll-margin-top:20px;padding:44px 48px 120px;border-radius:32px;background:var(--bg);color:var(--tx)}
+.t-white{box-shadow:inset 0 0 0 1px rgba(57,51,191,.08)}
+.t-soft{--bg:#ebe4ff;--cd:#fff;--sf:#fff}
+.t-lav{--bg:#daccfe;--hd:#1d1868;--tx:#262163;--mu:#4c3fc4;--cd:#fff;--cdb:rgba(57,51,191,.2);--wo:.09;--sf:#fff}
+.t-navy{--bg:#15123a;--hd:#fff;--tx:#d4cdff;--mu:#9d90ff;--cd:rgba(255,255,255,.08);--cdb:rgba(218,204,254,.22);--wm:#998afc;--wo:.16;--sf:rgba(255,255,255,.06)}
+.t-lime{--bg:#dffb64;--hd:#14123a;--tx:#262d0b;--mu:#4b5714;--cd:#fff;--cdb:rgba(20,18,58,.2);--wm:#14123a;--wo:.08}
+.t-grad{--bg:linear-gradient(150deg,#c0bdfd 0%,#998afc 100%);--hd:#14123a;--tx:#1d1950;--mu:#2f27a8;--cd:#fff;--cdb:rgba(20,18,58,.18);--wm:#fff;--wo:.22}
+.t-lime .hl,.t-lime mark{background:#14123a;color:var(--lime)}
+.num{position:absolute;z-index:-1;right:22px;bottom:-58px;font-size:220px;font-weight:700;line-height:1;letter-spacing:-.07em;color:var(--wm);opacity:var(--wo);pointer-events:none;user-select:none}
+/* номер раздела - 578 «Маркер»: салатовая полоса с острыми углами, как выделения в тексте */
+.kn{display:inline-flex;align-items:center;justify-content:center;padding:6px 10px;background:var(--lime);color:#14123a;font:700 15px/1 var(--ui);letter-spacing:0;font-variant-numeric:tabular-nums}
+.t-lime .kn{background:#14123a;color:var(--lime)}
+.tile h2{margin:20px 0 20px;font-size:40px;font-weight:700;line-height:1.06;letter-spacing:-.04em;color:var(--hd);text-wrap:balance}
+.pb{font-size:16px;line-height:1.66}
+.pb p{margin:0 0 14px}
+.pb p:last-child{margin-bottom:0}
+.pb strong{font-weight:700;color:var(--hd)}
+.pb code{padding:1px 7px;border-radius:7px;background:var(--cd);border:1px solid var(--cdb);font:500 .84em/1.5 var(--mono);color:var(--hd);white-space:nowrap}
+.pb a{color:var(--hd)}
+
+/* 01 - широкая плитка с таблицей */
+.wide{grid-column:1/-1;padding:52px 56px 56px}
+.w1{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:64px}
+.wl{position:relative}
+.wide h2{font-size:56px;line-height:1;letter-spacing:-.05em}
+.wide .wl .pb{font-size:17px}
+.wide .num{left:-14px;right:auto;bottom:-40px;font-size:300px}
+table.flow{width:100%;border-collapse:collapse;font-size:15px;line-height:1.45}
+.flow th{padding:0 14px 12px;border-bottom:2px solid var(--hd);font:600 11.5px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu);text-align:left}
+.flow td{padding:14px;border-bottom:1px solid var(--cdb);vertical-align:top}
+.flow .thw{display:inline-flex;align-items:center;gap:10px}
+/* значки столбцов: салатовые квадраты, как у четырёх пунктов вверху */
+.flow .thi{display:grid;place-items:center;width:32px;height:32px;border-radius:10px;background:var(--lime);color:#14123a}
+.flow .thi svg{display:block;width:19px;height:19px}
+/* подпись столбца со значком в ячейке - только на телефоне, где заголовков таблицы нет */
+.flow .tl{display:none}
+.flow th:first-child,.flow td:first-child{padding-left:0}
+.flow th:last-child,.flow td:last-child{padding-right:0}
+.flow td:first-child{width:31%;font-weight:600;color:var(--hd)}
+.flow td:nth-child(2){width:40%}
+.flow tbody tr{transition:background .15s}
+.flow tbody tr:hover{background:#faf8ff}
+.notes{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:14px;margin-top:36px;font-size:15px;line-height:1.6}
+.notes p{margin:0;padding:22px 24px;border-radius:22px;background:var(--sf)}
+.notes .n3{background:var(--navy);color:#d4cdff}
+.notes .n3 strong{display:block;margin-bottom:8px;font-size:18px;line-height:1.3;letter-spacing:-.015em;color:#fff}
+.notes .n1 .hl{font-weight:700}
+
+/* 06 - сервисы с кнопками */
+.pb ul{list-style:none;margin:18px 0 0;padding:0}
+.pb ul:not(.steps) li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--cdb)}
+.pb ul:not(.steps) li:last-child{border-bottom:1px solid var(--cdb)}
+.pv{min-width:0}
+.pbtn{flex:none;display:inline-flex;align-items:center;gap:6px;padding:8px 13px 8px 15px;border-radius:999px;background:var(--navy);color:#fff !important;text-decoration:none;font-size:13.5px;font-weight:600;line-height:1;white-space:nowrap;transition:background .15s,transform .15s}
+.pbtn svg{width:14px;height:14px}
+.pbtn:hover{background:#3933bf}
+.pbtn:active{transform:scale(.97)}
+:root[data-theme="dark"] .pbtn{background:var(--lime);color:#14123a !important}
+
+/* 07 - шаги удаления */
+.steps li{padding:16px 0;border-top:1px solid var(--cdb)}
+.steps li:last-child{padding-bottom:0}
+.steps .lb{margin-bottom:8px}
+.steps .dash{display:none}
+.path{line-height:2.1}
+.chip{display:inline-block;padding:2px 10px;border-radius:8px;background:var(--cd);border:1px solid var(--cdb);color:var(--hd);font-size:14.5px;font-weight:500;line-height:1.6;white-space:nowrap}
+.ar{font-style:normal;color:var(--mu);padding:0 1px}
+.sg{white-space:nowrap}
+
+/* связь */
+.contact{--mu:#9d90ff;--hd:#fff;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start;margin-top:16px;padding:52px 56px;border-radius:32px;background:var(--navy);color:#d4cdff;scroll-margin-top:20px;overflow:hidden}
+:root[data-theme="dark"] .contact,:root[data-theme="dark"] .t-navy,:root[data-theme="dark"] .notes .n3{box-shadow:inset 0 0 0 1px rgba(218,204,254,.16)}
+.contact h2{margin:20px 0 18px;font-size:64px;font-weight:700;line-height:1;letter-spacing:-.05em;color:var(--lime)}
+.cc{margin:0;font-size:17px;line-height:1.6}
+.cc a{color:var(--lime);font:600 .95em var(--mono);text-decoration:underline;text-underline-offset:4px}
+.tp-lime{background:var(--lime)}.tp-white{background:#fff}.tp-lav{background:#c0bdfd}
+.c3{display:flex;flex-direction:column;align-items:flex-start}
+.qrt{font:600 11.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lime)}
+.qrc{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:14px;padding:16px 16px 12px;border-radius:22px;background:#fff;text-decoration:none;transition:transform .2s}
+.qrc:hover{transform:rotate(-1.5deg) scale(1.02)}
+.qrc img{display:block;width:170px;height:170px;image-rendering:pixelated}
+.qrc span{font:700 15px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#14123a}
+.qrh{margin-top:16px;font:600 15px/1 var(--mono);color:#fff}
+.qro{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:11px 18px;border-radius:999px;background:var(--lime);color:#14123a;text-decoration:none;font-size:14.5px;font-weight:600;line-height:1;transition:transform .15s}
+.qro svg{width:15px;height:15px}
+.qro:hover{transform:translateY(-1px)}
+.qrp{margin:12px 0 0;font-size:13.5px;line-height:1.5;color:#bdb5f5}
+
+/* подвал - как на главной */
+.ft{margin-top:64px;padding:56px 0 36px;border-top:1px solid var(--line);color:var(--sub);font-size:15px}
+.ft .top{display:grid;grid-template-columns:5fr 3fr 3fr 3fr;gap:30px}
+.ft .logo{margin:0 0 12px}
+.ft p{margin:0;line-height:1.55}
+.ft h4{margin:4px 0 14px;font:600 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--alt)}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ft li a,.ft li span{color:var(--ink);text-decoration:none}
+.ft li a:hover{text-decoration:underline;text-underline-offset:3px}
+.ft .bot{display:flex;align-items:center;gap:16px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+.ft .cpy{margin-left:auto;font-size:14px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--alt);outline-offset:2px}
+
+/* тёмная тема плиток */
+:root[data-theme="dark"] .t-white{--bg:#12103a;--hd:#f1edff;--tx:#d9d3ff;--mu:#9d90ff;--cd:rgba(255,255,255,.06);--cdb:rgba(218,204,254,.18);--wm:#998afc;--wo:.12;--sf:#1b1750;box-shadow:inset 0 0 0 1px rgba(218,204,254,.12)}
+:root[data-theme="dark"] .t-soft{--bg:#1a1648;--hd:#f1edff;--tx:#d9d3ff;--mu:#9d90ff;--cd:rgba(255,255,255,.07);--cdb:rgba(218,204,254,.2);--wm:#998afc;--wo:.12}
+:root[data-theme="dark"] .t-lav{--bg:#2a2470;--hd:#fff;--tx:#e3ddff;--mu:#c0bdfd;--cd:rgba(255,255,255,.1);--cdb:rgba(218,204,254,.26);--wm:#daccfe;--wo:.1}
+:root[data-theme="dark"] .t-navy{--bg:#1b1650}
+:root[data-theme="dark"] .t-grad{--bg:linear-gradient(150deg,#3d33a3 0%,#221c66 100%);--hd:#fff;--tx:#e3ddff;--mu:#daccfe;--cd:rgba(255,255,255,.1);--cdb:rgba(218,204,254,.26);--wm:#fff;--wo:.1}
+:root[data-theme="dark"] .flow tbody tr:hover{background:rgba(255,255,255,.03)}
+
+/* планшет */
+@media (max-width:1080px){
+  .stmt{grid-template-columns:1fr;gap:32px}
+  .w1{grid-template-columns:1fr;gap:28px}
+  .wide .num{display:none}
+  .notes{grid-template-columns:1fr}
+}
+@media (max-width:900px){
+  .bento{grid-template-columns:1fr}
+  .toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* телефон */
+@media (max-width:700px){
+  .wrap,.pbar{padding-left:20px;padding-right:20px}
+  .pbar{gap:16px;padding-top:16px;padding-bottom:16px}.nav{gap:16px;font-size:14.5px}.nav .n-how{display:none}
+  .phead{margin:-72px 8px 0;padding:104px 0 28px;border-radius:0 0 28px 28px}
+  .phead .wrap{padding-left:14px;padding-right:14px}
+  h1{font-size:clamp(26px,8.2vw,34px);letter-spacing:-.035em;hyphens:auto}
+  .stmt{margin-top:26px;padding:26px 22px;border-radius:24px;gap:26px}
+  .stmt .hd{font-size:25px}
+  .quick{grid-template-columns:1fr;gap:18px}
+  .toc{margin:26px 0 16px}
+  .toc ol{display:flex;overflow-x:auto;margin:0 -20px;padding:0 20px 4px;width:calc(100% + 40px);scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+  .toc ol::-webkit-scrollbar{display:none}
+  .toc a{align-items:center;padding:9px 14px;border-radius:999px;white-space:nowrap}
+  .bento{gap:10px}
+  .tile{padding:28px 22px 92px;border-radius:24px}
+  .wide{padding:28px 22px 34px;border-radius:24px}
+  .tile h2{font-size:29px;margin:16px 0 14px}
+  .wide h2{font-size:34px}
+  .num{font-size:150px;bottom:-38px;right:12px}
+  .pb{font-size:15.5px}
+  table.flow,.flow tbody,.flow tr,.flow td{display:block;width:auto !important}
+  .flow thead{display:none}
+  .flow tr{padding:14px 0;border-bottom:1px solid var(--cdb)}
+  .flow tr:first-child{border-top:2px solid var(--hd)}
+  .flow td{padding:3px 0 !important;border:0}
+  .flow td:first-child{font-size:16px;margin-bottom:4px}
+  .flow .tl{display:flex;align-items:center;gap:8px;margin:6px 0 4px;font:600 10.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mu)}
+  .flow .tl .thi{width:24px;height:24px;border-radius:7px}
+  .flow .tl .thi svg{width:15px;height:15px}
+  .flow tbody tr:hover{background:none}
+  .notes{margin-top:22px;gap:10px}
+  .notes p{padding:18px 18px;border-radius:18px}
+  .pb ul:not(.steps) li{flex-direction:column;align-items:flex-start;gap:10px}
+  .contact{grid-template-columns:1fr;gap:34px;padding:30px 22px 34px;border-radius:24px}
+  .contact h2{font-size:46px}
+  .ft .top{grid-template-columns:1fr 1fr;gap:26px}.ft .top>div:first-child{grid-column:span 2}.ft .bot{flex-wrap:wrap}.ft .cpy{margin-left:0}
+}
+@media (max-width:400px){.pbar{gap:12px}.nav{gap:12px;font-size:14px}.logo{font-size:19px}.tbtn{width:36px;height:36px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+/* переключатель языка в подвале (25.11) - как на главной */
+details.lang{position:relative}
+details.lang>summary{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border-radius:19px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:14.5px;cursor:pointer;list-style:none}
+details.lang>summary::-webkit-details-marker{display:none}
+details.lang>summary svg{width:16px;height:16px}
+details.lang>summary .lg{width:17px;height:17px}
+details.lang[open]>summary svg:last-child{transform:rotate(180deg)}
+details.lang .lmenu{position:absolute;left:0;bottom:calc(100% + 8px);z-index:30;min-width:180px;padding:6px;border-radius:16px;background:var(--panel);border:1px solid var(--line);box-shadow:0 18px 40px -18px rgba(20,18,58,.45)}
+details.lang .lmenu a{display:block;padding:9px 12px;border-radius:10px;color:var(--ink);text-decoration:none;font-size:14.5px}
+details.lang .lmenu a:hover{background:var(--page)}
+details.lang .lmenu a[aria-current]{font-weight:600}
+html:lang(hi),html:lang(hi) *{letter-spacing:0!important}html:lang(hi) body :not(kbd):not(code){font-family:Inter,"Nirmala UI","Noto Sans Devanagari",sans-serif!important}</style>
+<link rel="canonical" href="https://praviloalex.github.io/kukuluku/privacy-hi.html">
+<link rel="alternate" hreflang="en" href="https://praviloalex.github.io/kukuluku/privacy-en.html">
+<link rel="alternate" hreflang="es" href="https://praviloalex.github.io/kukuluku/privacy-es.html">
+<link rel="alternate" hreflang="ru" href="https://praviloalex.github.io/kukuluku/privacy.html">
+<link rel="alternate" hreflang="uk" href="https://praviloalex.github.io/kukuluku/privacy-uk.html">
+<link rel="alternate" hreflang="ar" href="https://praviloalex.github.io/kukuluku/privacy-ar.html">
+<link rel="alternate" hreflang="fa" href="https://praviloalex.github.io/kukuluku/privacy-fa.html">
+<link rel="alternate" hreflang="zh" href="https://praviloalex.github.io/kukuluku/privacy-zh.html">
+<link rel="alternate" hreflang="ja" href="https://praviloalex.github.io/kukuluku/privacy-ja.html">
+<link rel="alternate" hreflang="pt" href="https://praviloalex.github.io/kukuluku/privacy-pt.html">
+<link rel="alternate" hreflang="tr" href="https://praviloalex.github.io/kukuluku/privacy-tr.html">
+<link rel="alternate" hreflang="vi" href="https://praviloalex.github.io/kukuluku/privacy-vi.html">
+<link rel="alternate" hreflang="id" href="https://praviloalex.github.io/kukuluku/privacy-id.html">
+<link rel="alternate" hreflang="hi" href="https://praviloalex.github.io/kukuluku/privacy-hi.html">
+<link rel="alternate" hreflang="ro" href="https://praviloalex.github.io/kukuluku/privacy-ro.html">
+<link rel="alternate" hreflang="x-default" href="https://praviloalex.github.io/kukuluku/privacy-en.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kukuluku">
+<meta property="og:title" content="गोपनीयता नीति - Kukuluku">
+<meta property="og:description" content="Kukuluku की गोपनीयता नीति: अनुवाद के लिए क्या और कब भेजा जाता है, आपके कंप्यूटर पर क्या रहता है और सब कुछ कैसे मिटाएँ।">
+<meta property="og:url" content="https://praviloalex.github.io/kukuluku/privacy-hi.html">
+<meta property="og:image" content="https://praviloalex.github.io/kukuluku/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="hi_IN">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<header class="pbar">
+  <a class="logo" href="home-hi.html"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43.2" fill="none" stroke="currentColor" stroke-width="13.6"/><circle cx="50" cy="50" r="17.3" fill="currentColor"/></svg>Kukuluku</a>
+  <nav class="nav" aria-label="अनुभाग"><a class="n-how" href="home-hi.html#how">कैसे काम करता है</a><a href="home-hi.html#faq">सवाल</a><a class="cur" href="#top" aria-current="page">गोपनीयता</a></nav>
+  <button class="tbtn" type="button" aria-label="लाइट या डार्क थीम"><svg class="mo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg><svg class="su" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</header>
+<section class="phead" id="top">
+  <div class="wrap">
+    <h1>गोपनीयता नीति</h1>
+    <p class="upd">अपडेट: 30 अक्टूबर 2026</p>
+    <div class="stmt">
+      <div class="sl"><p class="hd">Kukuluku आपका निजी डेटा <mark>न इकट्ठा करता है, न बेचता है और न किसी से साझा करता है</mark>।</p><p class="cp">यह एक्सटेंशन चुने हुए टेक्स्ट का अनुवाद करने के लिए बनाया गया है - और, जब तक आप कोई कुंजी दबाए रखते हैं, दिख रहे पेज का भी - बिना अकाउंट, विज्ञापन, एनालिटिक्स या तीसरे पक्ष की ट्रैकिंग के।</p></div>
+      <div class="quick"><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h9M8.5 3v2M11 5c-1 4.5-3.8 7.4-7 8.6M6.2 8.4c1.3 2.4 3.4 4.3 6 5.2"/><path d="M13 21l4-9 4 9M14.4 18h5.2"/></svg></span><b>मुख्य अनुवाद</b><span>चुने हुए टेक्स्ट के लिए और, कुंजी दबाए रखने पर, दिख रहे पेज के लिए Google अनुवाद।</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><b>वैकल्पिक AI</b><span>अपनी कुंजी: आपकी API कुंजी, आपकी सेवा।</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><b>डिवाइस पर</b><span>कुंजियाँ, इतिहास और शब्दकोश डिवाइस पर ही रहते हैं।</span></div><div class="qc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c5 0 9 5 10 7a14 14 0 0 1-2.7 3.6M6.6 6.6A14 14 0 0 0 2 12c1 2 5 7 10 7a9.7 9.7 0 0 0 5.4-1.6"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span><b>पते दर्ज नहीं</b><span>आपके खोले गए पेज कभी दर्ज नहीं होते।</span></div></div>
+    </div>
+  </div>
+</section>
+<main class="wrap">
+  <nav class="toc" aria-label="विषय-सूची"><h4>विषय-सूची</h4><ol><li><a href="#s01"><b>01</b>क्या भेजा जाता है, और कब</a></li><li><a href="#s02"><b>02</b>जिस पेज पर आप हैं, उसका पता</a></li><li><a href="#s03"><b>03</b>इतिहास और शब्दकोश</a></li><li><a href="#s04"><b>04</b>साइटें, जिन्हें आप खुद जोड़ते हैं</a></li><li><a href="#s05"><b>05</b>न एनालिटिक्स, न विज्ञापन, न बिक्री</a></li><li><a href="#s06"><b>06</b>तीसरे पक्ष की सेवाएँ</a></li><li><a href="#s07"><b>07</b>अपना डेटा कैसे मिटाएँ</a></li><li><a href="#s08"><b>08</b>API कुंजियाँ</a></li><li><a href="#s09"><b>09</b>नीति में बदलाव</a></li><li><a href="#contact"><b>10</b>संपर्क</a></li></ol></nav>
+  <div class="bento">
+<section class="tile t-white wide" id="s01">
+  <div class="w1"><div class="wl"><span class="kn">01</span><h2>क्या भेजा जाता है, और कब</h2><div class="pb"><p>Kukuluku के अपने सर्वर नहीं हैं और इसे अकाउंट की ज़रूरत नहीं। टेक्स्ट आपके ब्राउज़र से सीधे Google अनुवाद तक जाता है और, अगर आपने चालू किया है, तो आपकी चुनी हुई AI सेवा तक।</p></div><span class="num" aria-hidden="true">01</span></div>
+  <div class="wr pb"><table class="flow"><thead><tr><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5" /> <path d="M11 11.5v-2a1.5 1.5 0 0 1 3 0v2.5" /> <path d="M14 10.5a1.5 1.5 0 0 1 3 0v1.5" /> <path d="M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" /> <path d="M5 3l-1 -1" /> <path d="M4 7h-1" /> <path d="M14 3l1 -1" /> <path d="M15 6h1" /> </svg></span>आप यह करते हैं</span></th><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span></th><th><span class="thw"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span></th></tr></thead><tbody><tr><td data-l="आप यह करते हैं">टेक्स्ट चुनना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>चुना हुआ टेक्स्ट।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>हाल का इतिहास और शब्द-स्मृति, आपके डिवाइस पर</td></tr><tr><td data-l="आप यह करते हैं">किसी फ़ील्ड में अपना टेक्स्ट चुनना और <kbd>Alt+Q</kbd> दबाना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>वही टेक्स्ट। पासवर्ड, कार्ड और वन-टाइम कोड वाले फ़ील्ड कभी नहीं पढ़े जाते।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>कुछ नहीं</td></tr><tr><td data-l="आप यह करते हैं"><kbd>Alt+Q</kbd> दबाए रखना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>स्क्रीन पर दिखता टेक्स्ट, और उसके आसपास का थोड़ा-सा टेक्स्ट।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>कुछ नहीं: छोड़ते ही पेज पहले जैसा</td></tr><tr><td data-l="आप यह करते हैं"><kbd>Alt+Q</kbd> दो बार दबाना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>स्क्रीन पर दिखता टेक्स्ट, और बाद में साइट जो टेक्स्ट जोड़ती है।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>कुछ नहीं: अनुवाद Alt+Q, Esc या पट्टी से बंद होता है</td></tr><tr><td data-l="आप यह करते हैं">किसी साइट का हमेशा अनुवाद करना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>दिखता टेक्स्ट, हर बार जब उस साइट का कोई पेज खुलता है। Kukuluku की विंडो में बंद किया जा सकता है।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>साइट का नाम, आपकी अपनी सूची में</td></tr><tr><td data-l="आप यह करते हैं">किसी पैराग्राफ़ पर <kbd>Alt</kbd> दबाए रखना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>वह पैराग्राफ़, और अगला भी, अगर वह पास में हो।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>कुछ नहीं</td></tr><tr><td data-l="आप यह करते हैं"><kbd>Alt</kbd> दबाए रखकर क्लिक करना</td><td data-l="यह भेजा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M17 7l-10 10" /> <path d="M8 7l9 0l0 9" /> </svg></span>यह भेजा जाता है</span>आपका चुना हुआ शब्द, उसकी शब्दकोश-प्रविष्टि के लिए; और वह वाक्य दोबारा, अगर आप कोई दूसरा अनुवाद माँगें।</td><td data-l="यह रखा जाता है"><span class="tl"><span class="thi"><svg class="i586" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path stroke="none" d="M0 0h24v24H0z" fill="none"/> <path d="M3 19l18 0" /> <path d="M5 6m0 1a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-12a1 1 0 0 1 -1 -1z" /> </svg></span>यह रखा जाता है</span>सिर्फ़ वही, जो आप खुद सहेजें</td></tr></tbody></table></div></div>
+  <div class="notes pb"><p class="n1"><span class="hl">कुंजी दबाए रखने पर यह कभी नहीं पढ़ा या भेजा जाता</span> - इनपुट फ़ील्ड और एडिटर का टेक्स्ट, पासवर्ड, कोड ब्लॉक, साइट के वे हिस्से जिन पर अनुवाद न करने का निशान है, पेज का शीर्षक और उसका पता। जब किसी साइट पर Kukuluku रुका हुआ या बंद हो, तो वहाँ कुंजियाँ दबाए रखने से पेज का अनुवाद नहीं होता।</p><p class="n2">बाकी समय Kukuluku सिर्फ़ आपका चुना हुआ टेक्स्ट और उसके आसपास का वाक्य पढ़ता है। हर अनुरोध के साथ लक्ष्य भाषा भी जाती है। उच्चारण के लिए आपके ब्राउज़र की आवाज़ें इस्तेमाल होती हैं; उनमें से कुछ ऑनलाइन काम करती हैं। अनुवाद खुले टैब की मेमोरी में तब तक रहते हैं जब तक टैब रीलोड या बंद न हो, और इतिहास या शब्दकोश में तभी जाते हैं जब आप खुद कोई शब्द या वाक्य सहेजें।</p><p class="n3"><strong>इसके अलावा आपके डिवाइस से कुछ बाहर नहीं जाता, और पेजों के पते बिल्कुल दर्ज नहीं होते।</strong> आपका इतिहास, सहेजे गए शब्द, शब्द-स्मृति और इस्तेमाल के काउंटर डिवाइस पर ही रहते हैं: देखें अनुभाग 03। सेवाएँ टेक्स्ट को अपनी नीतियों के अनुसार संभालती हैं, और वे क्या रखती हैं, यह Kukuluku के नियंत्रण में नहीं: देखें अनुभाग 06।</p></div>
+</section>
+<section class="tile t-navy" id="s02"><span class="num" aria-hidden="true">02</span><span class="kn">02</span><h2>जिस पेज पर आप हैं, उसका पता</h2><div class="pb"><p><span class="hl">Kukuluku आपके खोले गए पेजों के पते दर्ज नहीं करता।</span> न ब्राउज़िंग इतिहास है, न पतों की सूची - न आपके इतिहास में, न शब्दकोश में, न शब्द-स्मृति में और न किसी सर्वर पर। सिर्फ़ उन्हीं साइटों के नाम रखे जाते हैं जिन्हें आप खुद जोड़ते हैं; उनके बारे में अनुभाग 04 में लिखा है।</p> <p>एक्सटेंशन आपके खुले टैब का पता दो स्थितियों में इस्तेमाल करता है। <span class="hl">हर पेज पर</span> वह आपके डिवाइस पर ही जाँचता है कि पेज Google Docs या Sheets है या नहीं, और साइट का नाम अनुभाग 04 की आपकी सूचियों में है या नहीं, ताकि पता रहे कि कब चुप रहना है और कब अनुवाद करना है। और <span class="hl">जब Kukuluku की विंडो खुली हो</span>, तो वह साइट का नाम लेता है - जैसे <code>example.com</code> - ताकि उसे <span class="hl">“इस साइट पर अनुवाद करें”</span> और <span class="hl">“पेज हमेशा अनुवाद करें”</span> स्विच के पास दिखा सके। <code>activeTab</code> अनुमति इसी के लिए है।</p> <p>दोनों स्थितियों में पता आपके डिवाइस पर इस्तेमाल होकर उसी समय छोड़ दिया जाता है। किसी साइट का नाम तभी लिखा जाता है जब आप खुद इनमें से कोई स्विच बदलें, और तब वह अनुभाग 04 में बताई गई आपकी अपनी स्थानीय सूची में जाता है।</p> <p>पिछले संस्करण हर सहेजे गए शब्द के साथ पेज का पता रखते थे। संस्करण 3.0 अब ऐसा नहीं करता, और अपडेट होते समय उन पुराने पतों को आपके डिवाइस से मिटा देता है।</p></div></section>
+<section class="tile t-lav" id="s03"><span class="num" aria-hidden="true">03</span><span class="kn">03</span><h2>इतिहास और शब्दकोश</h2><div class="pb"><p>Kukuluku हाल के अनुवाद आपके ब्राउज़र में स्थानीय रूप से रख सकता है, ताकि आप उन्हें एक्सटेंशन की विंडो में दोबारा देख या कॉपी कर सकें। इस इतिहास में चुना हुआ टेक्स्ट, अनुवाद, मूल भाषा, लक्ष्य भाषा, समय और <span class="hl">आपके चुने टेक्स्ट वाला वाक्य</span> हो सकता है - यह वाक्य सहेजे गए शब्द को दोहराते समय वाक्यांश को संदर्भ में दिखाने के काम आता है।</p> <p>जिन शब्दों का अनुवाद आप एक से ज़्यादा बार देखते हैं, और जो शब्द या वाक्य आप खुद सहेजते हैं, वे स्थानीय रूप से शब्दकोश के रूप में रखे जाते हैं, जिसे आप दोहरा सकते हैं। हर प्रविष्टि में शब्द या वाक्यांश, उसका अनुवाद, एक उदाहरण-वाक्य, वह आपको कितने अलग-अलग दिनों में मिला, और आपकी दोहराने की प्रगति होती है। प्रविष्टि में वह पेज नहीं होता जहाँ आपको शब्द मिला।</p> <p>Kukuluku स्थानीय <span class="hl">शब्द-स्मृति</span> भी रखता है: हर अनुवादित शब्द के लिए वह अनुवाद, उसे कितनी बार खोजा गया, और वह पहली व आखिरी बार कब मिला, दर्ज करता है। इसी से दोहराया गया शब्द नेटवर्क अनुरोध के बिना ही अनुवादित हो जाता है। इसमें न पेजों के पते रखे जाते हैं, न वाक्य, और इसका आकार सीमित है ताकि यह अनंत तक न बढ़े।</p> <p>यह सब आपके अपने डिवाइस पर <code>chrome.storage.local</code> में रखा जाता है। <strong>इसमें से कुछ भी Kukuluku के सर्वरों पर नहीं भेजा जाता</strong> - Kukuluku के सर्वर हैं ही नहीं - और यह सब आप एक्सटेंशन में ही मिटा सकते हैं।</p> <p>स्थानीय काउंटर, जैसे अनुवादों की संख्या और सक्रिय दिन, तय करते हैं कि रेटिंग या समर्थन का वैकल्पिक अनुरोध कब दिखाना है। इनमें कोई निजी पहचान नहीं होती और ये आपके डिवाइस पर ही रहते हैं।</p></div></section>
+<section class="tile t-soft" id="s04"><span class="num" aria-hidden="true">04</span><span class="kn">04</span><h2>साइटें, जिन्हें आप खुद जोड़ते हैं</h2><div class="pb"><p>आप किसी खास साइट पर Kukuluku बंद कर सकते हैं। तब उस साइट का नाम स्थानीय रूप से सहेजा जाता है, ताकि एक्सटेंशन को पता रहे कि वहाँ चुप रहना है।</p> <p>आप किसी साइट को <span class="hl">“पेज हमेशा अनुवाद करें”</span> पर भी रख सकते हैं। तब उसका नाम दूसरी स्थानीय सूची में सहेजा जाता है, ताकि एक्सटेंशन उस साइट के पेज अनुवाद के साथ खोले।</p> <p>इन सूचियों में <span class="hl">सिर्फ़ वे साइटें होती हैं जिन्हें आपने खुद जोड़ा</span>। ये इस बात का रिकॉर्ड नहीं हैं कि आप कहाँ-कहाँ गए: जिस साइट का स्विच आपने कभी नहीं बदला, वह इनमें कभी नहीं आती। उस साइट पर रहते हुए आप Kukuluku की विंडो में कोई भी स्विच वापस बदल सकते हैं; जिन साइटों पर अनुवाद बंद है, उनकी पूरी सूची एक्सटेंशन की सेटिंग्स में भी है, “बिना अनुवाद वाली साइटें” में। आपकी बाकी सेटिंग्स - जो जेस्चर आपने बंद किए, जिस भाषा में आप लिखते हैं - भी इसी तरह स्थानीय रूप से रखी जाती हैं।</p></div></section>
+<section class="tile t-lime" id="s05"><span class="num" aria-hidden="true">05</span><span class="kn">05</span><h2>न एनालिटिक्स, न विज्ञापन, न बिक्री</h2><div class="pb"><p>Kukuluku में न एनालिटिक्स ट्रैकर हैं, न विज्ञापन SDK, और यह उपयोगकर्ताओं का डेटा नहीं बेचता।</p> <p>Kukuluku हटाने के बाद Chrome हमारी साइट पर एक छोटा पेज खोलता है, जो कारण पूछता है। उस पेज के पते में सिर्फ़ एक्सटेंशन का संस्करण और मेनू की भाषा होती है - न पेजों के पते, न इतिहास, न पहचान। अगर आप कारणों पर निशान लगाकर “भेजें” दबाते हैं, तो सिर्फ़ वे कारण, संस्करण और भाषा Google फ़ॉर्म में दर्ज होते हैं; अगर आपकी भाषा मेनू में नहीं है और आप उसे सूची से चुनते हैं, तो आपकी माँगी भाषा भी दर्ज होती है। आप समस्या अपने शब्दों में भी लिख सकते हैं, 1000 अक्षरों तक, और जवाब चाहिए तो ईमेल पता छोड़ सकते हैं: दोनों वैसे ही दर्ज होते हैं जैसे आप लिखते हैं, और ईमेल पता सिर्फ़ आपको जवाब देने के लिए इस्तेमाल होता है। “भेजें” दबाने से पहले कुछ नहीं भेजा जाता, जवाब देना आपकी मर्ज़ी है, और पेज बंद करने से कुछ नहीं भेजा जाता।</p> <p>Kukuluku उपयोगकर्ताओं का डेटा सिर्फ़ चुने हुए टेक्स्ट और दिख रहे पेज के अनुवाद और वैकल्पिक AI व्याख्याओं को देने और बेहतर बनाने के लिए इस्तेमाल करता है, और Chrome वेब स्टोर की उपयोगकर्ता डेटा नीति का पालन करता है, जिसमें सीमित उपयोग (Limited Use) की शर्तें भी शामिल हैं।</p></div></section>
+<section class="tile t-white" id="s06"><span class="num" aria-hidden="true">06</span><span class="kn">06</span><h2>तीसरे पक्ष की सेवाएँ</h2><div class="pb"><p>चुना हुआ टेक्स्ट - और पेज-अनुवाद की कुंजियाँ दबाए रखने पर दिखता टेक्स्ट - आपकी सेटिंग्स के अनुसार इन सेवाओं को भेजा जा सकता है:</p> <ul> <li><div class="pv"><span class="hl">Google अनुवाद</span> - मुख्य अनुवाद, शब्दकोश-प्रविष्टियाँ और किसी वाक्य के दूसरे अनुवाद।</div> <a class="pbtn" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google गोपनीयता नीति<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">Anthropic Claude</span> - वैकल्पिक AI व्याख्याएँ।</div> <a class="pbtn" href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener noreferrer">Anthropic गोपनीयता नीति<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">OpenAI GPT</span> - वैकल्पिक AI व्याख्याएँ।</div> <a class="pbtn" href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener noreferrer">OpenAI गोपनीयता नीति<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">Google Gemini</span> - वैकल्पिक AI व्याख्याएँ।</div> <a class="pbtn" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google गोपनीयता नीति<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> <li><div class="pv"><span class="hl">xAI Grok</span> - वैकल्पिक AI व्याख्याएँ।</div> <a class="pbtn" href="https://x.ai/legal/privacy-policy" target="_blank" rel="noopener noreferrer">xAI गोपनीयता नीति<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></li> </ul></div></section>
+<section class="tile t-navy" id="s07"><span class="num" aria-hidden="true">07</span><span class="kn">07</span><h2>अपना डेटा कैसे मिटाएँ</h2><div class="pb"><ul class="steps"> <li><div class="lb"><span class="hl">सब कुछ एक साथ</span><span class="dash"> - </span></div><div class="path"><code>chrome://extensions</code> से Kukuluku हटाएँ। इससे एक्सटेंशन का पूरा स्थानीय भंडार साफ़ हो जाता है।</div></li> <li><div class="lb"><span class="hl">API कुंजी</span><span class="dash"> - </span></div><div class="path"><span class="chip">Kukuluku</span> खोलें <span class="sg"><i class="ar">&rarr; </i><span class="chip">सेटिंग्स</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">AI व्याख्याएँ</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">कुंजी का फ़ील्ड खाली करें</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">कुंजी सहेजें।</span></span></div></li> <li><div class="lb"><span class="hl">अनुवाद का इतिहास</span><span class="dash"> - </span></div><div class="path"><span class="chip">Kukuluku</span> खोलें <span class="sg"><i class="ar">&rarr; </i><span class="chip">सेटिंग्स</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">डेटा</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">इतिहास साफ़ करें।</span></span></div></li> <li><div class="lb"><span class="hl">शब्दकोश</span><span class="dash"> - </span></div><div class="path"><span class="chip">Kukuluku</span> खोलें <span class="sg"><i class="ar">&rarr; </i><span class="chip">शब्दकोश</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">शब्द के पास “हटाएँ”।</span></span></div></li> <li><div class="lb"><span class="hl">बिना अनुवाद वाली साइटें</span><span class="dash"> - </span></div><div class="path"><span class="chip">Kukuluku</span> खोलें <span class="sg"><i class="ar">&rarr; </i><span class="chip">सेटिंग्स</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">बिना अनुवाद वाली साइटें</span></span> <span class="sg"><i class="ar">&rarr; </i><span class="chip">साइट को फिर से चालू करें।</span></span></div></li> </ul></div></section>
+<section class="tile t-grad" id="s08"><span class="num" aria-hidden="true">08</span><span class="kn">08</span><h2>API कुंजियाँ</h2><div class="pb"><p>API कुंजियाँ <code>chrome.storage.local</code> में <span class="hl">सिर्फ़ आपके डिवाइस पर</span> रखी जाती हैं।</p> <p>कुंजियाँ Kukuluku के किसी सिस्टम को नहीं भेजी जातीं। कुंजी सिर्फ़ उसी AI सेवा को भेजी जाती है जिसके लिए आपने उसे डाला है, और सिर्फ़ तब जब आप व्याख्या माँगते हैं।</p></div></section>
+<section class="tile t-white" id="s09"><span class="num" aria-hidden="true">09</span><span class="kn">09</span><h2>नीति में बदलाव</h2><div class="pb"><p>अगर यह नीति काफ़ी बदलती है, तो हम ऊपर की तारीख बदलेंगे और मुख्य बदलाव Chrome वेब स्टोर के रिलीज़ नोट्स में बताएँगे।</p></div></section>
+  </div>
+  <section class="contact" id="contact">
+    <div class="c1"><span class="kn">10</span><h2>संपर्क</h2><p class="cc">कोई सवाल? Kukuluku खोलें &rarr; सेटिंग्स &rarr; यह कैसे काम करता है &rarr; हमें लिखें, या <a href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer">@kukuluku_bot</a> को संदेश भेजें।</p></div>
+    <div class="c3">
+      <div class="qrt">Telegram बॉट</div>
+      <a class="qrc" href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer" aria-label="Telegram में Kukuluku बॉट खोलें"><img src="img/qr-bot.png" width="220" height="220" alt="@kukuluku_bot का QR कोड"><span>स्कैन करें</span></a>
+      <div class="qrh">@kukuluku_bot</div>
+      <a class="qro" href="https://t.me/kukuluku_bot" target="_blank" rel="noopener noreferrer">Telegram में खोलें<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a>
+      <p class="qrp">तेज़ खबरें, मदद और नई सुविधाएँ सबसे पहले। कोई स्पैम नहीं।</p>
+    </div>
+  </section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="top">
+    <div><a class="logo" href="home-hi.html"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="43.2" fill="none" stroke="currentColor" stroke-width="13.6"/><circle cx="50" cy="50" r="17.3" fill="currentColor"/></svg>Kukuluku</a><p>चुने हुए टेक्स्ट का आपकी भाषा में अनुवाद करता है<br>पूरे पेज का अनुवाद करता है</p></div>
+    <div><h4>अनुभाग</h4><ul><li><a href="home-hi.html#how">कैसे काम करता है</a></li><li><a href="home-hi.html#faq">सवाल</a></li><li><a href="home-hi.html#privacy">गोपनीयता</a></li></ul></div>
+    <div><h4>दस्तावेज़</h4><ul><li><a href="#top">गोपनीयता नीति</a></li><li><span>नया क्या है</span></li></ul></div>
+    <div><h4>संपर्क</h4><ul><li><a href="https://t.me/kukuluku_bot" target="_blank" rel="noopener">हमें लिखें</a></li><li><a href="https://chromewebstore.google.com/detail/kukuluku/hjjilfhmifjaaifbddfcfpcipeogclen" target="_blank" rel="noopener">Chrome वेब स्टोर</a></li></ul></div>
+  </div>
+  <div class="bot"><details class="lang"><summary><svg class="lg" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /> </svg><span>हिन्दी</span><svg class="lc" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="m6 9 6 6 6-6" /> </svg></summary><div class="lmenu"><a href="privacy-en.html" hreflang="en" lang="en">English</a><a href="privacy-es.html" hreflang="es" lang="es">Español</a><a href="privacy.html" hreflang="ru" lang="ru">Русский</a><a href="privacy-uk.html" hreflang="uk" lang="uk">Українська</a><a href="privacy-ar.html" hreflang="ar" lang="ar">العربية</a><a href="privacy-fa.html" hreflang="fa" lang="fa">فارسی</a><a href="privacy-zh.html" hreflang="zh" lang="zh">中文</a><a href="privacy-ja.html" hreflang="ja" lang="ja">日本語</a><a href="privacy-pt.html" hreflang="pt" lang="pt">Português (Brasil)</a><a href="privacy-tr.html" hreflang="tr" lang="tr">Türkçe</a><a href="privacy-vi.html" hreflang="vi" lang="vi">Tiếng Việt</a><a href="privacy-id.html" hreflang="id" lang="id">Bahasa Indonesia</a><a href="privacy-hi.html" hreflang="hi" lang="hi" aria-current="true">हिन्दी</a><a href="privacy-ro.html" hreflang="ro" lang="ro">Română</a></div></details><span class="cpy">© 2026 Kukuluku&nbsp;- जो समझ न आए, उसे पढ़ने में मदद</span></div>
+</div></footer>
+<script>
+(function () {
+  'use strict';
+  var root = document.documentElement;
+  document.querySelector('.tbtn').addEventListener('click', function () {
+    var t = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = t;
+    try { localStorage.setItem('kk-theme', t); } catch (e) { /* без памяти - не страшно */ }
+  });
+})();
+</script>
+<script>
+/* Выбор в переключателе языка запоминается: корень больше не переводит на язык браузера. */
+document.querySelectorAll('body a[hreflang]').forEach(function (a) {
+  a.addEventListener('click', function () { try { localStorage.setItem('kk-lang', a.getAttribute('hreflang')); } catch (e) { /* закрытый режим */ } });
+});
+</script>
+</body>
+</html>
